@@ -1,0 +1,14 @@
+[
+  {
+    "name": "shiva",
+    "service": "electrician",
+    "location": "jigani",
+    "phone": "9987654656"
+  },
+  {
+    "name": "RAJ",
+    "service": "PLUMBER",
+    "location": "ECITY",
+    "phone": "7786549809"
+  }
+]
